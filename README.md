@@ -1,3 +1,6 @@
+# Feel_brew
+A Smart Café Ordering &amp; Management System built with Python, Streamlit, SQLite, Plotly, and custom CSS.
+
 # Feel Brew — Smart Café Ordering & Management System
 
 A full Streamlit café app: ordering, coupons, GST billing with PDF invoices,
