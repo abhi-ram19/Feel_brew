@@ -1,0 +1,6 @@
+streamlit
+pandas
+plotly
+qrcode[pil]
+fpdf2
+pillow
